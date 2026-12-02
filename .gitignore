@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Source assets folder (already copied to src/assets and public/cv)
+information/
+
+# Editor & OS
+.vscode/
+.DS_Store
+Thumbs.db
+npm-debug.log*

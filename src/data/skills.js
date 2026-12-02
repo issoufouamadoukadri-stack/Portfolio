@@ -1,0 +1,52 @@
+export const skillCategories = [
+  {
+    id: 'web-backend',
+    code: 'A',
+    title: 'Web & Back-end',
+    icon: 'Server',
+    skills: ['PHP 8.2', 'Laravel 12'],
+  },
+  {
+    id: 'python-data',
+    code: 'B',
+    title: 'Python & Data Science',
+    icon: 'BarChart3',
+    skills: ['Python', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Jupyter'],
+  },
+  {
+    id: 'ai',
+    code: 'C',
+    title: 'Intelligence artificielle',
+    icon: 'BrainCircuit',
+    skills: [
+      'Machine Learning',
+      'RAG (Retrieval-Augmented Generation)',
+      'Google Gemini / LLM',
+      'Prompt Engineering',
+      'Qdrant',
+      'Botpress',
+      'n8n',
+    ],
+  },
+  {
+    id: 'ui-mapping',
+    code: 'D',
+    title: 'Interface & Cartographie',
+    icon: 'MapPin',
+    skills: ['Tkinter', 'Leaflet API'],
+  },
+  {
+    id: 'bi',
+    code: 'E',
+    title: 'Data & Business Intelligence',
+    icon: 'PieChart',
+    skills: ['Power BI', 'Power Query', 'DAX'],
+  },
+  {
+    id: 'infra-db',
+    code: 'F',
+    title: 'Infrastructure & Bases de données',
+    icon: 'Database',
+    skills: ['Docker', 'PostgreSQL', 'MySQL', 'Git', 'GitHub'],
+  },
+];
